@@ -1,16 +1,27 @@
-## Hi there 👋
+### Olá, visitante! Meu nome é Luís Paulo 👋💻
 
-<!--
-**LPSS10/LPSS10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`Engenharia da Computação | Dados, Machine Learning e IA Generativa`
 
-Here are some ideas to get you started:
+* 📊 Analisando dados, construindo pipelines e treinando modelos preditivos com **Python**, **Pandas** e **Scikit-Learn**.
+* 🤖 Desenvolvendo fluxos com **LLMs** locais e em nuvem (**Ollama**, **Qwen**, **Gemini**, **Docker**) no **TrendsIA**.
+* 🌐 Criando aplicações interativas e visualizações práticas com **Streamlit** e **SQL**.
+* 📚 Em constante evolução unindo engenharia de software, dados e inteligência artificial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 Conjunto de tecnologias:
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="42" height="42"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="42" height="42"/>
+</p>
+
+Interessado em **Análise de Dados, Machine Learning e IA Generativa**, buscando aplicar boas práticas e construir soluções úteis para problemas reais.
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lu%C3%ADspaulodasilvadesiqueira)
