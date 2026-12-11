@@ -3,9 +3,9 @@
 `Engenharia da Computação | Dados, Machine Learning e IA Generativa`
 
 * 📊 Analisando dados, construindo pipelines e treinando modelos preditivos com **Python**, **Pandas** e **Scikit-Learn**.
-* 🤖 Desenvolvendo fluxos com **LLMs** locais e em nuvem (**Ollama**, **Qwen**, **Gemini**, **Docker**) no **TrendsIA**.
+* 🤖 Desenvolvendo fluxos com **LLMs** locais e em nuvem (**Ollama**, **Qwen**, **Gemini**, **Docker**) no ** Programa de Residência Tecnológica do Núcleo Softex Campinas. focado especificamente em Inteligência Artificial e Agentes de IA TrendsIA**.
 * 🌐 Criando aplicações interativas e visualizações práticas com **Streamlit** e **SQL**.
-* 📚 Em constante evolução unindo engenharia de software, dados e inteligência artificial.
+* 📚 Em constante evolução unindo engenharia de computação, dados e inteligência artificial.
 
 ---
 
