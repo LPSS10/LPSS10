@@ -25,3 +25,9 @@
 Interessado em **Análise de Dados, Machine Learning e IA Generativa**, buscando aplicar boas práticas e construir soluções úteis para problemas reais.
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lu%C3%ADspaulodasilvadesiqueira)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LPSS10/LPSS10/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LPSS10/LPSS10/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LPSS10/LPSS10/output/github-contribution-grid-snake.svg" />
+</picture>
